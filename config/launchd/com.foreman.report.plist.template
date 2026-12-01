@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key><string>com.foreman.report</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/usr/bin/python3</string>
+    <string>${FOREMAN_ROOT}/scheduler.py</string>
+    <string>report</string>
+  </array>
+  <key>WorkingDirectory</key><string>${FOREMAN_ROOT}</string>
+  <key>EnvironmentVariables</key>
+  <dict>
+    <key>PATH</key>
+    <string>${USER_HOME}/.nvm/versions/node/v20.20.1/bin:${USER_HOME}/.local/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin</string>
+    <key>PYTHONUNBUFFERED</key><string>1</string><key>HOME</key><string>${USER_HOME}</string>
+  </dict>
+  <key>StartCalendarInterval</key>
+  <dict>
+    <key>Hour</key><integer>18</integer>
+    <key>Minute</key><integer>0</integer>
+  </dict>
+  <key>StandardOutPath</key><string>${FOREMAN_ROOT}/logs/launchd-report.log</string>
+  <key>StandardErrorPath</key><string>${FOREMAN_ROOT}/logs/launchd-report.log</string>
+</dict>
+</plist>

@@ -1,0 +1,16 @@
+# 运行时与个人数据——永不入库（领班的隐私模型：你的世界只存在你机器上）
+.env
+state/
+tasks/
+memory/
+foreman.db*
+*.log
+nohup.out
+
+# Python
+__pycache__/
+*.pyc
+venv/
+
+# macOS
+.DS_Store

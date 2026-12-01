@@ -1,0 +1,161 @@
+{
+  "mcpServers": {
+    "office-local": {
+      "command": "${W2M_HOME}/work/web2mcp/venv/bin/python",
+      "args": [
+        "${W2M_HOME}/outputs/web2mcp/run_local.py",
+        "serve"
+      ]
+    },
+    "office-task-delay": {
+      "command": "${W2M_HOME}/work/web2mcp/venv/bin/python",
+      "args": [
+        "-m",
+        "web2mcp",
+        "serve",
+        "${W2M_HOME}/work/web2mcp/session-foreman/draft"
+      ],
+      "env": {
+        "PYTHONPATH": "${W2M_HOME}/outputs/web2mcp"
+      }
+    },
+    "office-todo": {
+      "command": "${W2M_HOME}/work/web2mcp/venv/bin/python",
+      "args": [
+        "-m",
+        "web2mcp",
+        "serve",
+        "${W2M_HOME}/work/web2mcp/foreman-three-contracts-20261024/profiles/todo"
+      ],
+      "env": {
+        "PYTHONPATH": "${W2M_HOME}/outputs/web2mcp"
+      }
+    },
+    "office-summary": {
+      "command": "${W2M_HOME}/work/web2mcp/venv/bin/python",
+      "args": [
+        "-m",
+        "web2mcp",
+        "serve",
+        "${W2M_HOME}/work/web2mcp/foreman-three-contracts-20261024/profiles/summary"
+      ],
+      "env": {
+        "PYTHONPATH": "${W2M_HOME}/outputs/web2mcp"
+      }
+    },
+    "office-output": {
+      "command": "${W2M_HOME}/work/web2mcp/venv/bin/python",
+      "args": [
+        "-m",
+        "web2mcp",
+        "serve",
+        "${W2M_HOME}/work/web2mcp/foreman-three-contracts-20261024/profiles/output"
+      ],
+      "env": {
+        "PYTHONPATH": "${W2M_HOME}/outputs/web2mcp"
+      }
+    },
+    "pinterest": {
+      "command": "${W2M_HOME}/work/web2mcp/venv/bin/python",
+      "args": [
+        "-m",
+        "web2mcp",
+        "serve",
+        "${W2M_HOME}/work/web2mcp/pinterest-session-20261025/profile"
+      ],
+      "env": {
+        "PYTHONPATH": "${W2M_HOME}/outputs/web2mcp"
+      }
+    },
+    "ndim-readonly": {
+      "command": "${W2M_HOME}/work/web2mcp/venv/bin/python",
+      "args": [
+        "${W2M_HOME}/work/web2mcp/ndim-session-20261025/profile/server.py"
+      ],
+      "env": {
+        "PYTHONPATH": "${W2M_HOME}/outputs/web2mcp"
+      }
+    },
+    "office_learning_record": {
+      "command": "${W2M_HOME}/work/web2mcp/venv/bin/python",
+      "args": [
+        "-m",
+        "web2mcp",
+        "serve",
+        "${W2M_HOME}/work/web2mcp/all-contracts-20261026/profiles/office_learning_record"
+      ]
+    },
+    "office_study_plan": {
+      "command": "${W2M_HOME}/work/web2mcp/venv/bin/python",
+      "args": [
+        "-m",
+        "web2mcp",
+        "serve",
+        "${W2M_HOME}/work/web2mcp/all-contracts-20261026/profiles/office_study_plan"
+      ]
+    },
+    "office_exercise": {
+      "command": "${W2M_HOME}/work/web2mcp/venv/bin/python",
+      "args": [
+        "-m",
+        "web2mcp",
+        "serve",
+        "${W2M_HOME}/work/web2mcp/all-contracts-20261026/profiles/office_exercise"
+      ]
+    },
+    "office_req_preselect": {
+      "command": "${W2M_HOME}/work/web2mcp/venv/bin/python",
+      "args": [
+        "-m",
+        "web2mcp",
+        "serve",
+        "${W2M_HOME}/work/web2mcp/all-contracts-20261026/profiles/office_req_preselect"
+      ]
+    },
+    "office_dj_assign": {
+      "command": "${W2M_HOME}/work/web2mcp/venv/bin/python",
+      "args": [
+        "-m",
+        "web2mcp",
+        "serve",
+        "${W2M_HOME}/work/web2mcp/all-contracts-20261026/profiles/office_dj_assign"
+      ]
+    },
+    "office_dj_todo": {
+      "command": "${W2M_HOME}/work/web2mcp/venv/bin/python",
+      "args": [
+        "-m",
+        "web2mcp",
+        "serve",
+        "${W2M_HOME}/work/web2mcp/all-contracts-20261026/profiles/office_dj_todo"
+      ]
+    },
+    "office_daily_reflect": {
+      "command": "${W2M_HOME}/work/web2mcp/venv/bin/python",
+      "args": [
+        "-m",
+        "web2mcp",
+        "serve",
+        "${W2M_HOME}/work/web2mcp/second-batch-20261026/profiles/office_daily_reflect"
+      ]
+    },
+    "office_notice_accept": {
+      "command": "${W2M_HOME}/work/web2mcp/venv/bin/python",
+      "args": [
+        "-m",
+        "web2mcp",
+        "serve",
+        "${W2M_HOME}/work/web2mcp/second-batch-20261026/profiles/office_notice_accept"
+      ]
+    },
+    "office_attach_submit": {
+      "command": "${W2M_HOME}/work/web2mcp/venv/bin/python",
+      "args": [
+        "-m",
+        "web2mcp",
+        "serve",
+        "${W2M_HOME}/work/web2mcp/upload-20261027/profile"
+      ]
+    }
+  }
+}
